@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Índice de capítulos e notas de leitura de Teoria dos Conjuntos.">
+  <title>Teoria dos Conjuntos</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="content/imported/catalog.js"></script>
+  <script defer src="content/catalog-topics.js"></script>
+  <script defer src="content/chapter2.js"></script>
+  <script defer src="content/chapter-map.js"></script>
+  <script defer src="assets/panel-resize.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="#" data-home>Teoria dos Conjuntos</a>
+    </div>
+  </header>
+
+  <main id="home" class="chapter" hidden>
+    <section class="hero" aria-labelledby="chapter-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> <b id="chapter-label">Capítulo 02</b></p>
+        <h1 id="chapter-title" tabindex="-1">Teoria básica<br><em>dos conjuntos</em></h1>
+        <p class="hero-summary">Um percurso pelos axiomas de ZFC e pelas construções que dão origem a relações, funções e ordens.</p>
+        <a class="primary-action" href="#notas/axiomas" data-note="axiomas">Começar a leitura <span aria-hidden="true">→</span></a>
+      </div>
+
+      <nav class="chapter-map" aria-labelledby="map-title">
+        <h2 id="map-title">Mapa do capítulo</h2>
+        <div class="map-tree">
+          <a class="map-root" href="#roteiro" data-roadmap aria-label="Ver a lista de seções">
+            <span>Capítulo</span><strong>02</strong>
+          </a>
+          <ul id="map-branches" class="map-branches"></ul>
+        </div>
+      </nav>
+    </section>
+
+    <section id="chapter-intro" class="chapter-intro note-body" aria-label="Introdução ao capítulo" hidden></section>
+    <section class="roadmap" id="roteiro" aria-labelledby="roadmap-title" tabindex="-1">
+      <div class="roadmap-intro">
+        <p class="eyebrow">Roteiro de leitura</p>
+        <h2 id="roadmap-title">Do axioma<br> à construção</h2>
+        <p>Abra uma nota e siga os links para ler as próximas ao lado.</p>
+      </div>
+      <nav aria-label="Seções do capítulo"><ol id="roadmap-list" class="roadmap-list"></ol></nav>
+    </section>
+    <footer class="chapter-footer">
+      <p>Baseado em <cite><a href="https://github.com/vo-rodrigues/settheory">Teoria dos Conjuntos</a></cite>, de Vinicius de Oliveira Rodrigues.</p>
+    </footer>
+  </main>
+
+  <main id="catalog" class="chapter catalog">
+    <div class="catalog-layout">
+      <nav class="catalog-topics" aria-labelledby="catalog-topics-label">
+        <p class="eyebrow" id="catalog-topics-label">Temas</p>
+        <ul id="catalog-topic-list"></ul>
+      </nav>
+      <div id="catalog-content" class="catalog-content"></div>
+    </div>
+    <noscript><p>Ative o JavaScript para navegar pelos capítulos e abrir as notas.</p></noscript>
+  </main>
+
+  <main id="reader" class="reader" hidden>
+    <aside class="reader-index" aria-labelledby="reader-title">
+      <p class="eyebrow"><span></span> Capítulo 02</p>
+      <h1 id="reader-title">Teoria básica<br><em>dos conjuntos</em></h1>
+      <nav aria-label="Roteiro do capítulo"><ol id="reader-list" class="roadmap-list"></ol></nav>
+      <a class="back-link" href="#roteiro" data-roadmap><span aria-hidden="true">←</span> Voltar ao roteiro</a>
+    </aside>
+    <section class="reading-area" aria-label="Leitura das notas">
+      <nav class="trail" aria-label="Notas abertas"><ol id="trail-list"></ol></nav>
+      <div id="panels" class="panels" tabindex="0" aria-label="Painéis de leitura, com rolagem horizontal"></div>
+    </section>
+  </main>
+  <p id="load-status" class="load-status" role="status" hidden></p>
+</body>
+</html>
